@@ -1,0 +1,28 @@
+--- Logistic Regression ---
+Accuracy: 0.5246
+Precision: 0.4488
+Recall: 0.5246
+F1 Score: 0.4536
+Roc Auc: 0.6088
+
+--- Decision Tree ---
+Accuracy: 0.4754
+Precision: 0.4752
+Recall: 0.4754
+F1 Score: 0.4729
+Roc Auc: 0.5119
+
+--- Random Forest ---
+Accuracy: 0.5410
+Precision: 0.4963
+Recall: 0.5410
+F1 Score: 0.4932
+Roc Auc: 0.6497
+
+--- SVM ---
+Accuracy: 0.5574
+Precision: 0.4672
+Recall: 0.5574
+F1 Score: 0.4941
+Roc Auc: 0.6752
+
